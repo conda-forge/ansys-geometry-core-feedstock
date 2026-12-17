@@ -1,6 +1,6 @@
 {% set python_min = "3.12" %}
 {% set name = "ansys-geometry-core" %}
-{% set version = "0.18.4" %}
+{% set version = "0.18.5" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ansys_geometry_core-{{ version }}.tar.gz
-  sha256: f52cb004e210e7ac2458aa6adac1676edee325db4f67f4de4b563b7287583deb
+  sha256: 4531db0941aacd3213d2e1e9153e9a8fdc643bca68afaf4ebfdffdcad08a43e3
 
 build:
   noarch: python
@@ -22,7 +22,7 @@ requirements:
     - pip
   run:
     - python >={{ python_min }},<4.0
-    - ansys-api-discovery ==1.2.19
+    - ansys-api-discovery >=1.3,<1.4
     - ansys-tools-common >=0.3,<1
     - ansys-tools-visualization-interface >=0.14.0,<1
     - beartype >=0.11.0,<0.24
