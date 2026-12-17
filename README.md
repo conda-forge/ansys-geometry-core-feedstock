@@ -193,4 +193,5 @@ Feedstock Maintainers
 
 * [@AlejandroFernandezLuces](https://github.com/AlejandroFernandezLuces/)
 * [@RobPasMue](https://github.com/RobPasMue/)
+* [@jacobrkerstetter](https://github.com/jacobrkerstetter/)
 
